@@ -3,3 +3,5 @@
 google-service-accounts.json
 
 test-images/
+
+__pycache__/
